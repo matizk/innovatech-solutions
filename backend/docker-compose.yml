@@ -1,21 +1,21 @@
 services:
   ms-auth:
     build:
-      context: ./ms-auth/ms-auth
+      context: ./ms-auth
     container_name: innovatech-ms-auth
     ports:
       - "8083:8083"
 
   ms-proyectos:
     build:
-      context: ./ms-proyectos/ms-proyectos
+      context: ./ms-proyectos
     container_name: innovatech-ms-proyectos
     ports:
       - "8081:8081"
 
   ms-recursos:
     build:
-      context: ./ms-recursos/ms-recursos
+      context: ./ms-recursos
     container_name: innovatech-ms-recursos
     ports:
       - "8082:8082"
@@ -29,7 +29,7 @@ services:
 
   bff:
     build:
-      context: ./bff/bff
+      context: ./bff
     container_name: innovatech-bff
     depends_on:
       - ms-proyectos
@@ -105,7 +105,7 @@ services:
 
   frontend:
     build:
-      context: ../innovatech-frontend-mercado-bello/innovatech-frontend
+      context: ../frontend
     container_name: innovatech-frontend
     depends_on:
       - bff

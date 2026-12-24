@@ -85,7 +85,7 @@ npm run build
 Normalmente no se ejecuta desde esta carpeta, sino desde el backend:
 
 ```powershell
-cd C:\Users\%USERNAME%\innovatech\innovatech-backend-mercado-bello
+cd innovatech-solutions\backend
 docker compose up -d --build
 ```
 

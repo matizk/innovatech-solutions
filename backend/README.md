@@ -85,19 +85,12 @@ Los roles especiales se pueden asignar desde la base de datos H2 de `ms-auth`.
 
 Antes de ejecutar, Docker Desktop debe estar abierto.
 
-Los repositorios deben quedar en la misma carpeta padre:
-
-```text
-innovatech
-|-- innovatech-backend-mercado-bello
-`-- innovatech-frontend-mercado-bello
-    `-- innovatech-frontend
-```
+El frontend y el backend estan en este mismo repositorio, asi que no hay que descargar nada mas.
 
 Comando:
 
 ```powershell
-cd C:\Users\%USERNAME%\innovatech\innovatech-backend-mercado-bello
+cd innovatech-solutions\backend
 docker compose up -d --build
 ```
 
@@ -124,17 +117,17 @@ docker compose down
 Abrir una terminal por cada servicio.
 
 ```powershell
-cd ms-auth\ms-auth
+cd ms-auth
 .\mvnw.cmd spring-boot:run
 ```
 
 ```powershell
-cd ms-proyectos\ms-proyectos
+cd ms-proyectos
 .\mvnw.cmd spring-boot:run
 ```
 
 ```powershell
-cd ms-recursos\ms-recursos
+cd ms-recursos
 .\mvnw.cmd spring-boot:run
 ```
 
@@ -144,7 +137,7 @@ cd ms-tareas
 ```
 
 ```powershell
-cd bff\bff
+cd bff
 .\mvnw.cmd spring-boot:run
 ```
 
@@ -163,19 +156,19 @@ cd api-gateway
 .\mvnw.cmd clean verify
 
 # BFF
-cd bff\bff
+cd bff
 .\mvnw.cmd clean verify
 
 # MS Auth
-cd ms-auth\ms-auth
+cd ms-auth
 .\mvnw.cmd clean verify
 
 # MS Proyectos
-cd ms-proyectos\ms-proyectos
+cd ms-proyectos
 .\mvnw.cmd clean verify
 
 # MS Recursos
-cd ms-recursos\ms-recursos
+cd ms-recursos
 .\mvnw.cmd clean verify
 
 # MS Tareas
@@ -188,10 +181,10 @@ cd ms-tareas
 Una vez ejecutado el comando `verify`, los reportes interactivos en HTML se generan en las siguientes rutas relativas:
 
 - **API Gateway:** `api-gateway\target\site\jacoco\index.html`
-- **BFF (Backend For Frontend):** `bff\bff\target\site\jacoco\index.html`
-- **MS Auth:** `ms-auth\ms-auth\target\site\jacoco\index.html`
-- **MS Proyectos:** `ms-proyectos\ms-proyectos\target\site\jacoco\index.html`
-- **MS Recursos:** `ms-recursos\ms-recursos\target\site\jacoco\index.html`
+- **BFF (Backend For Frontend):** `bff\target\site\jacoco\index.html`
+- **MS Auth:** `ms-auth\target\site\jacoco\index.html`
+- **MS Proyectos:** `ms-proyectos\target\site\jacoco\index.html`
+- **MS Recursos:** `ms-recursos\target\site\jacoco\index.html`
 - **MS Tareas:** `ms-tareas\target\site\jacoco\index.html`
 
 ## Cobertura validada
@@ -286,7 +279,6 @@ Las bases de datos H2 estan en memoria. Si se apagan los servicios o se ejecuta 
 - `ARQUITECTURA_EV3.md`: arquitectura de microservicios para tareas y KPIs.
 - `INFORME_EV3_COBERTURA.md`: resumen de pruebas unitarias, cobertura JaCoCo y resultados.
 - `DOCKER.md`: guia de ejecucion con Docker.
-- `GUIA_PRESENTACION.md`: apoyo para la defensa del proyecto.
 
 ## Branching
 

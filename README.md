@@ -2,6 +2,8 @@
 
 Plataforma academica full stack para la gestion de proyectos, recursos humanos y tareas. El sistema integra frontend React, backend con microservicios Spring Boot, BFF, API Gateway, autenticacion JWT, roles y despliegue local con Docker Compose.
 
+![Acceso a Innovatech Solutions](docs/img/login.png)
+
 ## Funcionalidades
 
 - Autenticacion con JWT y roles (`USUARIO`, `JEFE_PROYECTO`, `ADMIN`).
@@ -38,20 +40,22 @@ innovatech-solutions/
     ms-tareas/
     docker-compose.yml
   docs/
-    ev1/
-    ev3/
 ```
 
 ## Ejecucion
 
-El backend incluye un `docker-compose.yml` para levantar los servicios principales.
+Requisito: Docker Desktop.
 
 ```powershell
 cd backend
 docker compose up -d --build
 ```
 
-Luego abrir el frontend segun las instrucciones de `frontend/README.md`.
+La aplicacion queda en http://localhost:3000 y el API Gateway en http://localhost:8085. Los detalles estan en [backend/DOCKER.md](backend/DOCKER.md).
+
+## Pruebas
+
+Cada componente del backend se prueba con Maven y JaCoCo exige un minimo de 60% de cobertura. Los resultados estan en [backend/INFORME_EV3_COBERTURA.md](backend/INFORME_EV3_COBERTURA.md).
 
 ## Estado
 

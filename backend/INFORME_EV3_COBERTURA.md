@@ -97,10 +97,10 @@ Los reportes completos de cobertura están accesibles de forma local tras compil
 
 ### Ubicaciones físicas de los Reportes de Cobertura JaCoCo:
 * **API Gateway:** `api-gateway\target\site\jacoco\index.html`
-* **BFF:** `bff\bff\target\site\jacoco\index.html`
-* **ms-auth:** `ms-auth\ms-auth\target\site\jacoco\index.html`
-* **ms-proyectos:** `ms-proyectos\ms-proyectos\target\site\jacoco\index.html`
-* **ms-recursos:** `ms-recursos\ms-recursos\target\site\jacoco\index.html`
+* **BFF:** `bff\target\site\jacoco\index.html`
+* **ms-auth:** `ms-auth\target\site\jacoco\index.html`
+* **ms-proyectos:** `ms-proyectos\target\site\jacoco\index.html`
+* **ms-recursos:** `ms-recursos\target\site\jacoco\index.html`
 * **ms-tareas:** `ms-tareas\target\site\jacoco\index.html`
 
 ### Capturas Sugeridas para el Informe:

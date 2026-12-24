@@ -1,6 +1,6 @@
 # Docker - Innovatech Solutions
 
-Guia para levantar Innovatech Solutions con Docker Desktop. Esta es la forma recomendada para presentar el proyecto, porque evita abrir cinco terminales manuales con Java, Maven y Node.
+Guia para levantar Innovatech Solutions con Docker Desktop. Es la forma recomendada, porque evita abrir cinco terminales manuales con Java, Maven y Node.
 
 ## Que hace Docker en este proyecto
 
@@ -24,23 +24,16 @@ docker --version
 docker compose version
 ```
 
-## Estructura necesaria
+## Estructura
 
-El `docker-compose.yml` esta en el repositorio backend, pero tambien construye el frontend. Por eso ambos repos deben estar dentro de la misma carpeta padre:
-
-```text
-innovatech
-├── innovatech-backend-mercado-bello
-└── innovatech-frontend-mercado-bello
-    └── innovatech-frontend
-```
+El `docker-compose.yml` esta en `backend` y tambien construye la carpeta `frontend` de este repositorio.
 
 ## Levantar todo
 
 Desde PowerShell:
 
 ```powershell
-cd C:\Users\%USERNAME%\innovatech\innovatech-backend-mercado-bello
+cd innovatech-solutions\backend
 docker compose up --build
 ```
 
@@ -86,7 +79,7 @@ User Name: sa
 Password: vacio
 ```
 
-## Roles para la presentacion
+## Roles
 
 Primero registrar usuarios desde la web. Luego entrar a H2 de Auth y ejecutar:
 
@@ -121,14 +114,14 @@ docker compose down
 Si no hubo cambios de codigo:
 
 ```powershell
-cd C:\Users\%USERNAME%\innovatech\innovatech-backend-mercado-bello
+cd innovatech-solutions\backend
 docker compose up
 ```
 
 Si hubo cambios de codigo:
 
 ```powershell
-cd C:\Users\%USERNAME%\innovatech\innovatech-backend-mercado-bello
+cd innovatech-solutions\backend
 docker compose up --build
 ```
 
